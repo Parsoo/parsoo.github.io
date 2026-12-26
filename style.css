@@ -140,6 +140,8 @@ h1 em, h2 em { color: var(--accent); font-style: normal; }
 .evidence-block strong { color: var(--accent); font-weight: 700; }
 .limitation { margin: 12px 0 0; color: var(--dim); font-size: 11px; line-height: 1.75; }
 .limitation strong { color: #c5d1c0; }
+.project-resource-links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 18px; }
+.project-resource-note { margin: 10px 0 0; color: var(--dim); font-size: 11px; line-height: 1.7; }
 .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
 .project-card { min-width: 0; overflow: hidden; border: 1px solid #304034; background: var(--panel); transition: transform .2s, border-color .2s; }
 .project-illustration { position: relative; min-height: 210px; display: grid; place-items: center; overflow: hidden; border-bottom: 1px solid #304034; }
